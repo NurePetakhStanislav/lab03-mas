@@ -1,0 +1,11 @@
+﻿id,system,format_issues,description_present,category_present,review_present,approved,missing_info,evidence,llm_calls,seconds,drafts,stop_reason
+R1,team,0,True,True,True,True,2,2,3,5.01,1,approved
+R1,solo,0,True,True,True,True,1,2,1,1.91,,
+R2,team,0,True,True,True,True,3,2,3,5.44,1,approved
+R2,solo,0,True,True,True,True,1,3,1,3.49,,
+R3,team,0,True,True,True,True,3,2,6,14.78,2,approved
+R3,solo,0,True,True,True,True,2,2,1,1.03,,
+R4,team,0,True,True,True,True,3,2,3,4.51,1,approved
+R4,solo,0,True,True,True,True,2,1,1,0.99,,
+R5,team,0,True,True,True,False,3,2,9,22.82,3,max_drafts
+R5,solo,0,True,True,True,False,2,2,1,6.09,,

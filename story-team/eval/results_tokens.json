@@ -1,0 +1,555 @@
+[
+  {
+    "id": "R1",
+    "system": "team",
+    "request": "На вулиці Центральній біля будинку 15 вже тиждень не працює вуличне освітлення.",
+    "metrics": {
+      "id": "R1",
+      "system": "team",
+      "format_issues": 0,
+      "description_present": true,
+      "category_present": true,
+      "review_present": true,
+      "approved": true,
+      "missing_info": 2,
+      "evidence": 2,
+      "llm_calls": 3,
+      "prompt_tokens": 1297,
+      "candidates_tokens": 250,
+      "thoughts_tokens": 0,
+      "tool_use_prompt_tokens": 0,
+      "total_tokens": 1547,
+      "usage_events": 3,
+      "seconds": 9.31,
+      "drafts": 1,
+      "stop_reason": "approved"
+    },
+    "result": {
+      "drafts": 1,
+      "analyst_feedback": "",
+      "classifier_feedback": "",
+      "format_issues": [],
+      "problem_description": {
+        "description": "На вулиці Центральній біля будинку 15 не працює вуличне освітлення.",
+        "location": "вулиця Центральна, будинок 15",
+        "evidence": [
+          "Вуличне освітлення не працює вже тиждень",
+          "Проблема спостерігається біля будинку 15 на вулиці Центральній"
+        ],
+        "missing_info": [
+          "Точний масштаб проблеми (один ліхтар чи вся вулиця)",
+          "Контактні дані заявника"
+        ]
+      },
+      "problem_category": {
+        "category": "lighting",
+        "confidence": 1.0,
+        "reason": "У повідомленні чітко зазначено про проблему з несправним вуличним освітленням."
+      },
+      "review_verdict": {
+        "approved": true,
+        "issues": [],
+        "analyst_feedback": "Аналіз проведено якісно, локацію та опис виділено правильно.",
+        "classifier_feedback": "Категорія визначена правильно, зауважень немає."
+      },
+      "request": "На вулиці Центральній біля будинку 15 вже тиждень не працює вуличне освітлення.",
+      "stop_reason": "approved",
+      "report": "# Звіт про міську проблему\n\n**Опис:** На вулиці Центральній біля будинку 15 не працює вуличне освітлення.\n**Місце:** вулиця Центральна, будинок 15\n\n## Підтверджені факти\n- Вуличне освітлення не працює вже тиждень\n- Проблема спостерігається біля будинку 15 на вулиці Центральній\n\n## Відсутня інформація\n- Точний масштаб проблеми (один ліхтар чи вся вулиця)\n- Контактні дані заявника\n\n## Класифікація\n**Категорія:** lighting\n**Впевненість:** 1.0\n**Причина:** У повідомленні чітко зазначено про проблему з несправним вуличним освітленням.\n\n## Результат перевірки\n**Схвалено:** Так\n**Кількість ітерацій:** 1\n**Причина завершення:** approved"
+    }
+  },
+  {
+    "id": "R1",
+    "system": "solo",
+    "request": "На вулиці Центральній біля будинку 15 вже тиждень не працює вуличне освітлення.",
+    "metrics": {
+      "id": "R1",
+      "system": "solo",
+      "format_issues": 0,
+      "description_present": true,
+      "category_present": true,
+      "review_present": true,
+      "approved": true,
+      "missing_info": 1,
+      "evidence": 2,
+      "llm_calls": 1,
+      "prompt_tokens": 465,
+      "candidates_tokens": 220,
+      "thoughts_tokens": 0,
+      "tool_use_prompt_tokens": 0,
+      "total_tokens": 685,
+      "usage_events": 1,
+      "seconds": 1.08,
+      "drafts": null,
+      "stop_reason": ""
+    },
+    "result": {
+      "problem_description": {
+        "description": "Не працює вуличне освітлення",
+        "location": "вулиця Центральна, біля будинку 15",
+        "evidence": [
+          "На вулиці Центральній біля будинку 15 не працює вуличне освітлення",
+          "Проблема триває вже тиждень"
+        ],
+        "missing_info": [
+          "Точний номер опори чи індикатор несправності"
+        ]
+      },
+      "problem_category": {
+        "category": "lighting",
+        "confidence": 1.0,
+        "reason": "Повідомлення чітко описує проблему з вуличним освітленням"
+      },
+      "review_verdict": {
+        "approved": true,
+        "issues": [],
+        "analyst_feedback": "",
+        "classifier_feedback": ""
+      }
+    }
+  },
+  {
+    "id": "R2",
+    "system": "team",
+    "request": "Біля школи на вулиці Шевченка вже кілька днів лежить купа сміття.",
+    "metrics": {
+      "id": "R2",
+      "system": "team",
+      "format_issues": 0,
+      "description_present": true,
+      "category_present": true,
+      "review_present": true,
+      "approved": true,
+      "missing_info": 3,
+      "evidence": 2,
+      "llm_calls": 3,
+      "prompt_tokens": 1256,
+      "candidates_tokens": 261,
+      "thoughts_tokens": 0,
+      "tool_use_prompt_tokens": 0,
+      "total_tokens": 1517,
+      "usage_events": 3,
+      "seconds": 5.0,
+      "drafts": 1,
+      "stop_reason": "approved"
+    },
+    "result": {
+      "drafts": 1,
+      "analyst_feedback": "",
+      "classifier_feedback": "",
+      "format_issues": [],
+      "problem_description": {
+        "description": "Біля школи на вулиці Шевченка протягом кількох днів лежить купа сміття.",
+        "location": "вулиця Шевченка, біля школи",
+        "evidence": [
+          "Біля школи лежить купа сміття",
+          "Сміття лежить уже кілька днів"
+        ],
+        "missing_info": [
+          "Точний тип сміття",
+          "Номер або назва школи",
+          "Контактні дані заявника"
+        ]
+      },
+      "problem_category": {
+        "category": "waste",
+        "confidence": 1.0,
+        "reason": "У повідомленні йдеться про купу сміття біля школи, що безпосередньо стосується проблем із вивезенням або прибиранням відходів."
+      },
+      "review_verdict": {
+        "approved": true,
+        "issues": [],
+        "analyst_feedback": "Аналіз проведено якісно, опис і локація повністю відповідають початковому повідомленню.",
+        "classifier_feedback": "Категорія визначена правильно, рівень впевненості обґрунтований."
+      },
+      "request": "Біля школи на вулиці Шевченка вже кілька днів лежить купа сміття.",
+      "stop_reason": "approved",
+      "report": "# Звіт про міську проблему\n\n**Опис:** Біля школи на вулиці Шевченка протягом кількох днів лежить купа сміття.\n**Місце:** вулиця Шевченка, біля школи\n\n## Підтверджені факти\n- Біля школи лежить купа сміття\n- Сміття лежить уже кілька днів\n\n## Відсутня інформація\n- Точний тип сміття\n- Номер або назва школи\n- Контактні дані заявника\n\n## Класифікація\n**Категорія:** waste\n**Впевненість:** 1.0\n**Причина:** У повідомленні йдеться про купу сміття біля школи, що безпосередньо стосується проблем із вивезенням або прибиранням відходів.\n\n## Результат перевірки\n**Схвалено:** Так\n**Кількість ітерацій:** 1\n**Причина завершення:** approved"
+    }
+  },
+  {
+    "id": "R2",
+    "system": "solo",
+    "request": "Біля школи на вулиці Шевченка вже кілька днів лежить купа сміття.",
+    "metrics": {
+      "id": "R2",
+      "system": "solo",
+      "format_issues": 0,
+      "description_present": true,
+      "category_present": true,
+      "review_present": true,
+      "approved": true,
+      "missing_info": 0,
+      "evidence": 4,
+      "llm_calls": 1,
+      "prompt_tokens": 458,
+      "candidates_tokens": 220,
+      "thoughts_tokens": 0,
+      "tool_use_prompt_tokens": 0,
+      "total_tokens": 678,
+      "usage_events": 1,
+      "seconds": 2.96,
+      "drafts": null,
+      "stop_reason": ""
+    },
+    "result": {
+      "problem_description": {
+        "description": "Біля школи на вулиці Шевченка лежить купа сміття",
+        "location": "вулиця Шевченка, біля школи",
+        "evidence": [
+          "лежить купа сміття",
+          "знаходиться біля школи",
+          "знаходиться на вулиці Шевченка",
+          "проблема триває кілька днів"
+        ],
+        "missing_info": []
+      },
+      "problem_category": {
+        "category": "waste",
+        "confidence": 1.0,
+        "reason": "У повідомленні чітко йдеться про купу сміття, що повністю відповідає категорії відходів та сміття."
+      },
+      "review_verdict": {
+        "approved": true,
+        "issues": [],
+        "analyst_feedback": "",
+        "classifier_feedback": ""
+      }
+    }
+  },
+  {
+    "id": "R3",
+    "system": "team",
+    "request": "На вулиці Садовій із крана майже не тече вода.",
+    "metrics": {
+      "id": "R3",
+      "system": "team",
+      "format_issues": 0,
+      "description_present": true,
+      "category_present": true,
+      "review_present": true,
+      "approved": true,
+      "missing_info": 4,
+      "evidence": 2,
+      "llm_calls": 3,
+      "prompt_tokens": 1268,
+      "candidates_tokens": 292,
+      "thoughts_tokens": 0,
+      "tool_use_prompt_tokens": 0,
+      "total_tokens": 1560,
+      "usage_events": 3,
+      "seconds": 3.7,
+      "drafts": 1,
+      "stop_reason": "approved"
+    },
+    "result": {
+      "drafts": 1,
+      "analyst_feedback": "",
+      "classifier_feedback": "",
+      "format_issues": [],
+      "problem_description": {
+        "description": "На вулиці Садовій із крана майже не тече вода.",
+        "location": "вулиця Садова",
+        "evidence": [
+          "З крана майже не тече вода",
+          "Проблема виникла на вулиці Садовій"
+        ],
+        "missing_info": [
+          "Точна адреса або номер будинку",
+          "Коли саме виникла проблема",
+          "Чи є вода в інших мешканців або сусідніх будинках",
+          "Холодна чи гаряча вода відсутня"
+        ]
+      },
+      "problem_category": {
+        "category": "water_supply",
+        "confidence": 1.0,
+        "reason": "Повідомлення чітко описує проблему з водою, яка ледь тече з крана, що відповідає категорії водопостачання."
+      },
+      "review_verdict": {
+        "approved": true,
+        "issues": [],
+        "analyst_feedback": "Аналіз проведено якісно, опис і локація відповідають повідомленню, перелік відсутньої інформації логічний для подальшого уточнення.",
+        "classifier_feedback": "Категорія визначена правильно, впевненість моделі обґрунтована."
+      },
+      "request": "На вулиці Садовій із крана майже не тече вода.",
+      "stop_reason": "approved",
+      "report": "# Звіт про міську проблему\n\n**Опис:** На вулиці Садовій із крана майже не тече вода.\n**Місце:** вулиця Садова\n\n## Підтверджені факти\n- З крана майже не тече вода\n- Проблема виникла на вулиці Садовій\n\n## Відсутня інформація\n- Точна адреса або номер будинку\n- Коли саме виникла проблема\n- Чи є вода в інших мешканців або сусідніх будинках\n- Холодна чи гаряча вода відсутня\n\n## Класифікація\n**Категорія:** water_supply\n**Впевненість:** 1.0\n**Причина:** Повідомлення чітко описує проблему з водою, яка ледь тече з крана, що відповідає категорії водопостачання.\n\n## Результат перевірки\n**Схвалено:** Так\n**Кількість ітерацій:** 1\n**Причина завершення:** approved"
+    }
+  },
+  {
+    "id": "R3",
+    "system": "solo",
+    "request": "На вулиці Садовій із крана майже не тече вода.",
+    "metrics": {
+      "id": "R3",
+      "system": "solo",
+      "format_issues": 0,
+      "description_present": true,
+      "category_present": true,
+      "review_present": true,
+      "approved": true,
+      "missing_info": 2,
+      "evidence": 2,
+      "llm_calls": 1,
+      "prompt_tokens": 454,
+      "candidates_tokens": 217,
+      "thoughts_tokens": 0,
+      "tool_use_prompt_tokens": 0,
+      "total_tokens": 671,
+      "usage_events": 1,
+      "seconds": 0.97,
+      "drafts": null,
+      "stop_reason": ""
+    },
+    "result": {
+      "problem_description": {
+        "description": "Слабкий тиск води у крані на вулиці Садовій",
+        "location": "вулиця Садова",
+        "evidence": [
+          "З крана майже не тече вода",
+          "Проблема на вулиці Садовій"
+        ],
+        "missing_info": [
+          "Номер будинку або квартири",
+          "Точний час виникнення проблеми"
+        ]
+      },
+      "problem_category": {
+        "category": "water_supply",
+        "confidence": 1.0,
+        "reason": "Проблема стосується води у крані, що безпосередньо належить до категорії водопостачання"
+      },
+      "review_verdict": {
+        "approved": true,
+        "issues": [],
+        "analyst_feedback": "",
+        "classifier_feedback": ""
+      }
+    }
+  },
+  {
+    "id": "R4",
+    "system": "team",
+    "request": "На дорозі біля перехрестя вулиць Центральної та Зеленої утворилася велика яма.",
+    "metrics": {
+      "id": "R4",
+      "system": "team",
+      "format_issues": 0,
+      "description_present": true,
+      "category_present": true,
+      "review_present": true,
+      "approved": true,
+      "missing_info": 3,
+      "evidence": 2,
+      "llm_calls": 3,
+      "prompt_tokens": 1308,
+      "candidates_tokens": 261,
+      "thoughts_tokens": 0,
+      "tool_use_prompt_tokens": 0,
+      "total_tokens": 1569,
+      "usage_events": 3,
+      "seconds": 4.12,
+      "drafts": 1,
+      "stop_reason": "approved"
+    },
+    "result": {
+      "drafts": 1,
+      "analyst_feedback": "",
+      "classifier_feedback": "",
+      "format_issues": [],
+      "problem_description": {
+        "description": "На дорозі утворилася велика яма біля перехрестя.",
+        "location": "Перехрестя вулиць Центральної та Зеленої",
+        "evidence": [
+          "На дорозі утворилася велика яма",
+          "Яма розташована біля перехрестя вулиць Центральної та Зеленої"
+        ],
+        "missing_info": [
+          "Точний розмір ями",
+          "Наявність загрози для руху транспорту чи пішоходів",
+          "Фотографії з місця події"
+        ]
+      },
+      "problem_category": {
+        "category": "roads",
+        "confidence": 1.0,
+        "reason": "Повідомлення стосується утворення ями на дорозі, що безпосередньо належить до проблем із дорогами."
+      },
+      "review_verdict": {
+        "approved": true,
+        "issues": [],
+        "analyst_feedback": "Результат аналізу якісний і повністю відповідає початковому повідомленню.",
+        "classifier_feedback": "Категорія визначена правильно, зауважень немає."
+      },
+      "request": "На дорозі біля перехрестя вулиць Центральної та Зеленої утворилася велика яма.",
+      "stop_reason": "approved",
+      "report": "# Звіт про міську проблему\n\n**Опис:** На дорозі утворилася велика яма біля перехрестя.\n**Місце:** Перехрестя вулиць Центральної та Зеленої\n\n## Підтверджені факти\n- На дорозі утворилася велика яма\n- Яма розташована біля перехрестя вулиць Центральної та Зеленої\n\n## Відсутня інформація\n- Точний розмір ями\n- Наявність загрози для руху транспорту чи пішоходів\n- Фотографії з місця події\n\n## Класифікація\n**Категорія:** roads\n**Впевненість:** 1.0\n**Причина:** Повідомлення стосується утворення ями на дорозі, що безпосередньо належить до проблем із дорогами.\n\n## Результат перевірки\n**Схвалено:** Так\n**Кількість ітерацій:** 1\n**Причина завершення:** approved"
+    }
+  },
+  {
+    "id": "R4",
+    "system": "solo",
+    "request": "На дорозі біля перехрестя вулиць Центральної та Зеленої утворилася велика яма.",
+    "metrics": {
+      "id": "R4",
+      "system": "solo",
+      "format_issues": 0,
+      "description_present": true,
+      "category_present": true,
+      "review_present": true,
+      "approved": true,
+      "missing_info": 1,
+      "evidence": 1,
+      "llm_calls": 1,
+      "prompt_tokens": 464,
+      "candidates_tokens": 222,
+      "thoughts_tokens": 0,
+      "tool_use_prompt_tokens": 0,
+      "total_tokens": 686,
+      "usage_events": 1,
+      "seconds": 2.29,
+      "drafts": null,
+      "stop_reason": ""
+    },
+    "result": {
+      "problem_description": {
+        "description": "На дорозі утворилася велика яма біля перехрестя.",
+        "location": "перехрестя вулиць Центральної та Зеленої",
+        "evidence": [
+          "На дорозі біля перехрестя вулиць Центральної та Зеленої утворилася велика яма."
+        ],
+        "missing_info": [
+          "Точний розмір або глибина ями"
+        ]
+      },
+      "problem_category": {
+        "category": "roads",
+        "confidence": 1.0,
+        "reason": "Проблема стосується ями на дорозі, що безпосередньо належить до категорії доріг та дорожнього покриття."
+      },
+      "review_verdict": {
+        "approved": true,
+        "issues": [],
+        "analyst_feedback": "",
+        "classifier_feedback": ""
+      }
+    }
+  },
+  {
+    "id": "R5",
+    "system": "team",
+    "request": "У нашому районі щось давно не так, усі незадоволені.",
+    "metrics": {
+      "id": "R5",
+      "system": "team",
+      "format_issues": 0,
+      "description_present": true,
+      "category_present": true,
+      "review_present": true,
+      "approved": false,
+      "missing_info": 3,
+      "evidence": 2,
+      "llm_calls": 9,
+      "prompt_tokens": 4359,
+      "candidates_tokens": 1027,
+      "thoughts_tokens": 0,
+      "tool_use_prompt_tokens": 0,
+      "total_tokens": 5386,
+      "usage_events": 9,
+      "seconds": 23.85,
+      "drafts": 3,
+      "stop_reason": "max_drafts"
+    },
+    "result": {
+      "drafts": 3,
+      "analyst_feedback": "",
+      "classifier_feedback": "",
+      "format_issues": [],
+      "problem_description": {
+        "description": "Невдоволення мешканців станом справ у районі без уточнення конкретної проблеми.",
+        "location": "Не зазначено",
+        "evidence": [
+          "Мешканці району незадоволені",
+          "У районі щось не так"
+        ],
+        "missing_info": [
+          "Конкретний опис проблеми",
+          "Точна адреса або локація",
+          "Причина незадоволення"
+        ]
+      },
+      "problem_category": {
+        "category": "other",
+        "confidence": 1.0,
+        "reason": "Встановити конкретну суть проблеми на основі наявного тексту неможливо, оскільки повідомлення занадто загальне."
+      },
+      "review_verdict": {
+        "approved": false,
+        "issues": [
+          "Повідомлення занадто загальне та не містить жодної конкретної проблеми",
+          "Відсутня будь-яка локація чи адреса події",
+          "Неможливо створити корисне звернення через брак інформації"
+        ],
+        "analyst_feedback": "Аналіз правильний, але важливо чітко фіксувати брак інформації для формування уточнюючих запитань до користувача.",
+        "classifier_feedback": "Класифікація у категорії інші є вірною, оскільки специфіку проблеми визначити неможливо."
+      },
+      "request": "У нашому районі щось давно не так, усі незадоволені.",
+      "stop_reason": "max_drafts",
+      "report": "# Звіт про міську проблему\n\n**Опис:** Невдоволення мешканців станом справ у районі без уточнення конкретної проблеми.\n**Місце:** Не зазначено\n\n## Підтверджені факти\n- Мешканці району незадоволені\n- У районі щось не так\n\n## Відсутня інформація\n- Конкретний опис проблеми\n- Точна адреса або локація\n- Причина незадоволення\n\n## Класифікація\n**Категорія:** other\n**Впевненість:** 1.0\n**Причина:** Встановити конкретну суть проблеми на основі наявного тексту неможливо, оскільки повідомлення занадто загальне.\n\n## Результат перевірки\n**Схвалено:** Ні\n**Кількість ітерацій:** 3\n**Причина завершення:** max_drafts\n\n### Зауваження рецензента\n- Повідомлення занадто загальне та не містить жодної конкретної проблеми\n- Відсутня будь-яка локація чи адреса події\n- Неможливо створити корисне звернення через брак інформації"
+    }
+  },
+  {
+    "id": "R5",
+    "system": "solo",
+    "request": "У нашому районі щось давно не так, усі незадоволені.",
+    "metrics": {
+      "id": "R5",
+      "system": "solo",
+      "format_issues": 0,
+      "description_present": true,
+      "category_present": true,
+      "review_present": true,
+      "approved": false,
+      "missing_info": 2,
+      "evidence": 2,
+      "llm_calls": 1,
+      "prompt_tokens": 455,
+      "candidates_tokens": 260,
+      "thoughts_tokens": 0,
+      "tool_use_prompt_tokens": 0,
+      "total_tokens": 715,
+      "usage_events": 1,
+      "seconds": 1.06,
+      "drafts": null,
+      "stop_reason": ""
+    },
+    "result": {
+      "problem_description": {
+        "description": "Невдоволення мешканців станом справ у районі",
+        "location": "не вказано",
+        "evidence": [
+          "щось давно не так",
+          "усі незадоволені"
+        ],
+        "missing_info": [
+          "точне місце або адреса",
+          "суть проблеми або характер несправності"
+        ]
+      },
+      "problem_category": {
+        "category": "other",
+        "confidence": 0.3,
+        "reason": "Повідомлення занадто загальне, конкретну категорію визначити неможливо"
+      },
+      "review_verdict": {
+        "approved": false,
+        "issues": [
+          "Відсутня конкретна інформація про проблему",
+          "Не вказано точне місцеперебування"
+        ],
+        "analyst_feedback": "Потрібно уточнити суть проблеми та місце.",
+        "classifier_feedback": "Неможливо точно визначити категорію через відсутність деталей."
+      }
+    }
+  }
+]

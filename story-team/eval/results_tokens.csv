@@ -1,0 +1,11 @@
+﻿id,system,format_issues,description_present,category_present,review_present,approved,missing_info,evidence,llm_calls,prompt_tokens,candidates_tokens,thoughts_tokens,tool_use_prompt_tokens,total_tokens,usage_events,seconds,drafts,stop_reason
+R1,team,0,True,True,True,True,2,2,3,1297,250,0,0,1547,3,9.31,1,approved
+R1,solo,0,True,True,True,True,1,2,1,465,220,0,0,685,1,1.08,,
+R2,team,0,True,True,True,True,3,2,3,1256,261,0,0,1517,3,5.0,1,approved
+R2,solo,0,True,True,True,True,0,4,1,458,220,0,0,678,1,2.96,,
+R3,team,0,True,True,True,True,4,2,3,1268,292,0,0,1560,3,3.7,1,approved
+R3,solo,0,True,True,True,True,2,2,1,454,217,0,0,671,1,0.97,,
+R4,team,0,True,True,True,True,3,2,3,1308,261,0,0,1569,3,4.12,1,approved
+R4,solo,0,True,True,True,True,1,1,1,464,222,0,0,686,1,2.29,,
+R5,team,0,True,True,True,False,3,2,9,4359,1027,0,0,5386,9,23.85,3,max_drafts
+R5,solo,0,True,True,True,False,2,2,1,455,260,0,0,715,1,1.06,,
